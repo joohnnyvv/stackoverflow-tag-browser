@@ -67,7 +67,7 @@
     "@storybook/test": "^8.0.4",
     "eslint-plugin-storybook": "^0.8.0",
     "prop-types": "^15.8.1",
-    "storybook": "^8.0.4",
+    "storybook": "^8.6.15",
     "webpack": "^5.91.0"
   }
 }
